@@ -1,3 +1,7 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
 .background-image {
     background-image: url(/assets/image.png);
     filter: invert(74%) sepia(23%) saturate(1081%) hue-rotate(123deg) brightness(82%) contrast(101%);
@@ -25,17 +29,17 @@
     font-size: 25px;
 }
 
-.links {
+.navlinks {
     width: calc(100vw - 175px);
     height: auto;
 }
 
-.links a {
+.navlinks a {
     color: #6aa684;
     font-size: 25px;
 }
 
-.links ul {
+.navlinks ul {
     display: flex;
     list-style: none;
     gap: 20px;
@@ -55,7 +59,6 @@
     -webkit-text-fill-color: transparent;
 }
 
-
 main {
     flex: 1;
     display: flex;
@@ -71,18 +74,8 @@ main {
     display: flex;
 }
 
-#profile {
-    display: flex;
-    height: 200px;
-}
-
-.name {
-    margin-left: 10px;
-    margin-right: 10px;
-}
-
-.name h1 {
-    font-size: 45px;
+#column {
+    width: 405px;
 }
 
 .item {
@@ -96,8 +89,23 @@ main {
     position: relative;
 }
 
-body {
-    font-family: Arial, Helvetica, sans-serif;
+#profile {
+    display: flex;
+    height: 200px;
+}
+
+.name {
+    margin-left: 10px;
+    margin-right: 10px;
+    max-width: 220px;
+}
+
+.name h1 {
+    font-size: 30px;
+}
+
+#chatango {
+    height: 350px;
 }
 
 #cards {
@@ -105,12 +113,17 @@ body {
     margin-top: 5px;
 }
 
-#links a  {
+#links a {
     color: #6aa684;
 }
+
+#links h1 {
+    padding-left: 15px;
+}
+
 .bottom {
     position: fixed;
-    top:auto;
+    top: auto;
     bottom: 10px;
     left: 10px;
     right: auto;
