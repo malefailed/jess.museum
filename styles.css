@@ -1,39 +1,117 @@
-.fade {
-}
-
-
 .background-image {
-    background-image: url(image.png);
+    background-image: url(/assets/image.png);
     filter: invert(74%) sepia(23%) saturate(1081%) hue-rotate(123deg) brightness(82%) contrast(101%);
     /*filter computed from https://codepen.io/sosuke/pen/Pjoqqp */
-    width: 100dvh;
-    height: 100dvh;
+    width: 100vw;
+    height: 100vh;
     position: fixed;
     left: 0;
     right: 0;
     top: 0;
-    margin-right: 20px;
+    z-index: -1;
     background-color: #ffffff;
 }
 
-.content {
-    position: fixed;
-    left: 0;
-    right: 0;
-    z-index: 999;
-    margin-left: 20px;
-    color: #FDFFFC;
-}
-
 .header {
-    z-index: 99;
-    color: white;
+    backdrop-filter: blur(40px);
+    border: #000000;
+    border-style: solid;
+    border-radius: 5px;
+    border-width: 4px;
+    display: flex;
 }
 
-.centering_header {
-    margin-left: 10px;
-    text-align: left;
-    align-self: flex-start;
+.header p {
+    font-size: 25px;
+}
+
+.links {
+    width: calc(100vw - 175px);
+    height: auto;
+}
+
+.links a {
+    color: #6aa684;
+    font-size: 25px;
+}
+
+.links ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    margin-top: 25px
+}
+
+.text-gradient {
+    margin-left: 25px;
+    color: #8fe4b4;
+    background-image: linear-gradient(0deg,
+            #8fe4b4,
+            #6aa684 25%,
+            #476b56 50%,
+            white 100%);
+    background-clip: ;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+main {
     flex: 1;
-    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    max-width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+
+    display: flex;
+}
+
+#profile {
+    display: flex;
+    height: 200px;
+}
+
+.name {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.name h1 {
+    font-size: 45px;
+}
+
+.item {
+    margin: 5px;
+    border: #000000;
+    border-style: solid;
+    border-radius: 5px;
+    border-width: 4px;
+    backdrop-filter: blur(40px);
+    color: #8fe4b4;
+    position: relative;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#cards {
+    padding: 10px;
+    margin-top: 5px;
+}
+
+#links a  {
+    color: #6aa684;
+}
+.bottom {
+    position: fixed;
+    top:auto;
+    bottom: 10px;
+    left: 10px;
+    right: auto;
 }
