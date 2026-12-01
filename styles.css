@@ -67,15 +67,13 @@ main {
 }
 
 .container {
-    max-width: fit-content;
     margin-left: auto;
     margin-right: auto;
-
     display: flex;
 }
 
 #column {
-    width: 405px;
+width: 405px;
 }
 
 .item {
@@ -127,4 +125,13 @@ main {
     bottom: 10px;
     left: 10px;
     right: auto;
+}
+
+#lastfm  {
+    display: flex;
+    z-index: -1;
+}
+
+#hitcount {
+    padding-bottom: 325px;
 }
